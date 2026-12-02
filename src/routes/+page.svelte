@@ -44,4 +44,14 @@
 
 </section>
 
+<!-- Creates the area for the 3D piano preview. -->
+<section id="configurator" class="mx-8 mb-12 flex min-h-[400px] items-center justify-center border border-white/10 bg-[#191919]">
+
+    <!-- Displays a temporary message until the 3D model is loaded. -->
+    <p class="text-sm tracking-widest text-gray-500">
+        3D PIANO PREVIEW
+    </p>
+
+</section>
+
 </div>
