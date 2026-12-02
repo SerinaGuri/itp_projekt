@@ -1,6 +1,8 @@
 
 <script>
+    import PianoViewer from '#lib/PianoViewer.svelte';
     let selectedColor = $state('Black'); // Sets black as the default colour.
+    let selectedMaterial = $state('Glossy Lacquer'); // Stores the selected piano material.
 </script>
 
 
@@ -52,9 +54,9 @@
     <div class="flex min-h-[400px] items-center justify-center border border-white/10 bg-[#191919] lg:col-span-2">
 
         <!-- Displays a temporary preview message. -->
-        <p class="text-sm tracking-widest text-gray-500">
-            3D PIANO PREVIEW
-        </p>
+        <div class="text-sm tracking-widest text-gray-500">
+            <PianoViewer />
+        </div>
 
     </div>
 
@@ -71,10 +73,7 @@
             Choose your preferred piano design.
         </p>
         
-<!-- Stores the currently selected piano colour. -->
-<script>
-    let selectedColor = $state('Black'); // Sets black as the default colour.
-</script>
+
 
 <!-- Creates the colour selection section. -->
 <div class="mt-8">
@@ -99,6 +98,43 @@
     <p class="mt-4 text-sm text-gray-400">Selected: {selectedColor}</p>
 
 </div>
+
+<!-- Stores the selected piano material. -->
+<script>
+    let selectedMaterial = $state('Glossy Lacquer'); // Sets the default material.
+</script>
+
+<!-- Creates the material selection section. -->
+<div class="mt-8">
+
+    <!-- Displays the material heading. -->
+    <h4 class="mb-4 text-sm tracking-widest text-[#c5a46d]">MATERIAL</h4>
+
+    <!-- Creates the material selection buttons. -->
+    <div class="flex flex-col gap-3">
+
+        <!-- Selects glossy lacquer. -->
+        <button aria-label="Glossy Lacquer" onclick={() => selectedMaterial = 'Glossy Lacquer'} class="border border-white/20 p-3 text-left text-sm hover:border-[#c5a46d]">
+            Glossy Lacquer
+        </button>
+
+        <!-- Selects matte finish. -->
+        <button aria-label="Matte Finish" onclick={() => selectedMaterial = 'Matte Finish'} class="border border-white/20 p-3 text-left text-sm hover:border-[#c5a46d]">
+            Matte Finish
+        </button>
+
+        <!-- Selects wood finish. -->
+        <button aria-label="Wood Finish" onclick={() => selectedMaterial = 'Wood Finish'} class="border border-white/20 p-3 text-left text-sm hover:border-[#c5a46d]">
+            Wood Finish
+        </button>
+
+    </div>
+
+    <!-- Displays the selected material. -->
+    <p class="mt-4 text-sm text-gray-400">Selected: {selectedMaterial}</p>
+
+</div>
+
 
     </div>
 
