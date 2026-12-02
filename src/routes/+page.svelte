@@ -1,8 +1,8 @@
 
-<!-- Sets the browser tab title. -->
-<svelte:head>
-    <title>Grand Piano Configurator</title>
-</svelte:head>
+<script>
+    let selectedColor = $state('Black'); // Sets black as the default colour.
+</script>
+
 
 <!-- Creates the main dark page. -->
 <div class="min-h-screen bg-[#101010] text-white">
@@ -70,6 +70,35 @@
         <p class="text-sm text-gray-400">
             Choose your preferred piano design.
         </p>
+        
+<!-- Stores the currently selected piano colour. -->
+<script>
+    let selectedColor = $state('Black'); // Sets black as the default colour.
+</script>
+
+<!-- Creates the colour selection section. -->
+<div class="mt-8">
+
+    <!-- Displays the section heading. -->
+    <h4 class="mb-4 text-sm tracking-widest text-[#c5a46d]">COLOUR</h4>
+
+    <!-- Displays the available colour buttons. -->
+    <div class="flex gap-4">
+
+       <!-- Selects black as the piano colour. -->
+<button aria-label="Black" onclick={() => selectedColor = 'Black'} class="h-9 w-9 rounded-full border-2 border-[#c5a46d] bg-black"></button>
+
+<!-- Selects white as the piano colour. -->
+<button aria-label="White" onclick={() => selectedColor = 'White'} class="h-9 w-9 rounded-full border border-gray-400 bg-white"></button>
+
+<!-- Selects brown as the piano colour. -->
+<button aria-label="Brown" onclick={() => selectedColor = 'Brown'} class="h-9 w-9 rounded-full border border-gray-400 bg-[#654321]"></button>
+    </div>
+
+    <!-- Displays the currently selected colour. -->
+    <p class="mt-4 text-sm text-gray-400">Selected: {selectedColor}</p>
+
+</div>
 
     </div>
 
