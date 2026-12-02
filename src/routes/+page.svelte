@@ -44,14 +44,36 @@
 
 </section>
 
-<!-- Creates the area for the 3D piano preview. -->
-<section id="configurator" class="mx-8 mb-12 flex min-h-[400px] items-center justify-center border border-white/10 bg-[#191919]">
 
-    <!-- Displays a temporary message until the 3D model is loaded. -->
-    <p class="text-sm tracking-widest text-gray-500">
-        3D PIANO PREVIEW
-    </p>
+<!-- Creates a grid for the preview and customization panel. -->
+<section id="configurator" class="mx-8 mb-12 grid gap-6 lg:grid-cols-3">
+
+    <!-- Creates the piano preview area. -->
+    <div class="flex min-h-[400px] items-center justify-center border border-white/10 bg-[#191919] lg:col-span-2">
+
+        <!-- Displays a temporary preview message. -->
+        <p class="text-sm tracking-widest text-gray-500">
+            3D PIANO PREVIEW
+        </p>
+
+    </div>
+
+    <!-- Creates the customization panel. -->
+    <div class="border border-white/10 bg-[#191919] p-6">
+
+        <!-- Displays the panel heading. -->
+        <h3 class="mb-4 text-xl font-light">
+            Customize Piano
+        </h3>
+
+        <!-- Describes the panel. -->
+        <p class="text-sm text-gray-400">
+            Choose your preferred piano design.
+        </p>
+
+    </div>
 
 </section>
+
 
 </div>
